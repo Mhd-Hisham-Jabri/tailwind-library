@@ -1,0 +1,108 @@
+@source "./";
+
+@import "tailwindcss";
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Define your design tokens directly */
+@theme {
+  /* Colors */
+  --color-primary: oklch(0.397 0.088 267.414);
+  --color-primary-foreground: oklch(0.973 0.009 264.522);
+  --color-secondary: oklch(0.939 0.019 252.881);
+  --color-secondary-foreground: oklch(0.397 0.088 267.414);
+  --color-accent: oklch(0.939 0.019 252.881);
+  --color-accent-foreground: oklch(0.397 0.088 267.414);
+  --color-muted: oklch(0.985 0 0);
+  --color-muted-foreground: oklch(55.55% 0 0);
+  --color-destructive: oklch(0.579 0.214 27.172);
+  --color-destructive-foreground: oklch(0.968 0.014 17.399);
+  --color-background: oklch(100% 0.00011 271.152);
+  --color-foreground: oklch(0.205 0 0);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.307 0.056 268.966);
+  --color-popover: oklch(100% 0.00011 271.152);
+  --color-popover-foreground: oklch(0.307 0.056 268.966);
+  --color-border: oklch(0.887 0.038 253.23);
+  --color-input: oklch(0.887 0.038 253.23);
+  --color-ring: oklch(0.397 0.088 267.414);
+  
+  /* Chart colors */
+  --color-chart-1: oklch(0.631 0.101 183.848);
+  --color-chart-2: oklch(0.677 0.157 35.096);
+  --color-chart-3: oklch(0.379 0.044 226.154);
+  --color-chart-4: oklch(0.833 0.119 88.346);
+  --color-chart-5: oklch(0.784 0.126 58.996);
+  
+  /* Sidebar colors */
+  --color-sidebar: oklch(100% 0.00011 271.152);
+  --color-sidebar-foreground: oklch(0.371 0 0);
+  --color-sidebar-primary: oklch(0.397 0.088 267.414);
+  --color-sidebar-primary-foreground: oklch(0.973 0.009 264.522);
+  --color-sidebar-accent: oklch(0.939 0.019 252.881);
+  --color-sidebar-accent-foreground: oklch(0.397 0.088 267.414);
+  --color-sidebar-border: oklch(0.928 0.006 264.531);
+  --color-sidebar-ring: oklch(0.725 0.091 252.092);
+  
+  /* Custom colors */
+  --color-secondary-muted: oklch(0.97 0 0);
+  --color-background-primary: oklch(0.973 0.009 264.522);
+  --color-light-background-primary: oklch(0.9718 0.0091 258.34);
+  --color-success: oklch(0.72 0.192 149.52);
+  
+  /* Border radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-default: 0.375rem;
+}
+
+/* Dark mode overrides */
+.dark {
+  --color-primary: oklch(0.973 0.009 264.522);
+  --color-primary-foreground: oklch(0.397 0.088 267.414);
+  --color-secondary: oklch(0.446 0.116 267.658);
+  --color-secondary-foreground: oklch(0.973 0.009 264.522);
+  --color-accent: oklch(0.446 0.116 267.658);
+  --color-accent-foreground: oklch(0.973 0.009 264.522);
+  --color-muted: oklch(0.2686 0 0);
+  --color-muted-foreground: oklch(0.7155 0 0);
+  --color-destructive: oklch(0.4 0.135 25.81);
+  --color-destructive-foreground: oklch(0.968 0.014 17.399);
+  --color-background: oklch(0.307 0.056 268.966);
+  --color-foreground: oklch(0.9851 0 0);
+  --color-card: oklch(0.307 0.056 268.966);
+  --color-card-foreground: oklch(0.973 0.009 264.522);
+  --color-popover: oklch(0.307 0.056 268.966);
+  --color-popover-foreground: oklch(0.973 0.009 264.522);
+  --color-border: oklch(0.446 0.116 267.658);
+  --color-input: oklch(0.446 0.116 267.658);
+  --color-ring: oklch(0.814 0.063 250.074);
+  
+  --color-chart-1: oklch(0.53 0.193 262.049);
+  --color-chart-2: oklch(0.612 0.209 6.139);
+  --color-chart-3: oklch(0.723 0.15 60.58);
+  --color-chart-4: oklch(0.619 0.203 312.742);
+  --color-chart-5: oklch(0.699 0.134 165.461);
+  
+  --color-sidebar-foreground: oklch(0.939 0.019 252.881);
+  --color-sidebar-primary: oklch(0.489 0.215 264.201);
+  --color-sidebar-primary-foreground: oklch(1 0 0);
+  --color-sidebar-accent: oklch(0.446 0.116 267.658);
+  --color-sidebar-accent-foreground: oklch(0.939 0.019 252.881);
+  --color-sidebar-border: oklch(0.446 0.116 267.658);
+  --color-sidebar-ring: oklch(0.814 0.063 250.074);
+  
+  --color-light-background-primary: oklch(0.3035 0.0562 268.92);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
